@@ -1,0 +1,27 @@
+// // Task 5 — Category Display
+
+// fetch("https://fakestoreapi.com/products")
+// .then(res => res.json())
+// .then(products => {
+
+//     let api = document.querySelector(".api");
+
+//     products.forEach(product => {
+
+//         let div = document.createElement("div");
+
+//         div.className = "card";
+
+//         div.innerHTML = `
+//             <p>Title: ${product.title}</p>
+//             <p>Category: ${product.category}</p>
+//             <p>Price: $${product.price}</p>
+
+//             <hr>
+//         `;
+
+//         api.appendChild(div);
+
+//     });
+
+// });
